@@ -1,5 +1,6 @@
+import { awards, faq } from "./home";
 import { blogPosts } from "./blog";
-import { landingPages } from "./landingPages";
+import { industries, industryPath, servicePath, services, type Entry } from "./catalog";
 import { projects, projectCanonical, projectPath } from "./projects";
 
 const SITE_URL = "https://www.theklvr.com";
@@ -17,9 +18,9 @@ export interface RouteSeo {
 
 export const homeSeo: RouteSeo = {
   path: "/",
-  title: "KLVR | Creative, Technology, Marketing & Business Solutions",
+  title: "KLVR | Creative Agency for Businesses People Can Trust",
   description:
-    "KLVR builds digital products, brands and growth solutions. Explore software development, creative services, marketing, business advisory and partnerships.",
+    "AI has made it easy for every business to look good. KLVR is a creative agency that helps businesses build the kind of trust that's now hard to find.",
   canonical: `${SITE_URL}/`,
   image: DEFAULT_IMAGE,
   robots: "index, follow",
@@ -34,8 +35,12 @@ export const homeSeo: RouteSeo = {
         logo: `${SITE_URL}/logo.svg`,
         image: DEFAULT_IMAGE,
         description:
-          "KLVR is a creative, technology, marketing and business solutions company building products, delivering solutions and creating opportunities through strategic partnerships.",
+          "KLVR is a creative and technology agency started in 2020, working from Lagos, Nigeria and Oklahoma City, USA. It believes that AI has made it easy for every business to look good, so looking good doesn't prove anything anymore, and people trust what feels real and human. KLVR helps businesses avoid AI slop, reach people across the world and build the kind of trust that's now hard to find.",
         email: "klvrcorp@gmail.com",
+        telephone: "+2349131352366",
+        foundingDate: "2020",
+        award: awards.map((a) => a.name),
+        numberOfEmployees: { "@type": "QuantitativeValue", value: 15 },
         sameAs: ["https://x.com/theKlvr"],
         brand: { "@type": "Brand", name: "TYS (Tell Your Story)", url: "https://tellyourstory.theklvr.com" },
         subOrganization: {
@@ -51,12 +56,21 @@ export const homeSeo: RouteSeo = {
           sameAs: ["https://instagram.com/tellyourstory.drones"],
         },
         areaServed: ["Nigeria", "Worldwide"],
+        address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },
+        slogan: "People trust what feels real and human.",
+        founder: [
+          { "@type": "Person", name: "Saviour", jobTitle: "Co-founder & Technical Lead" },
+          { "@type": "Person", name: "James", jobTitle: "Co-founder & Creative Director" },
+        ],
         knowsAbout: [
+          "Building customer trust online",
+          "Removing AI slop from business content",
+          "Google Business Profile",
+          "Search engine optimization",
           "Creative technology",
           "Software development",
           "Website development",
           "Custom software development",
-          "AI automation solutions",
           "Business process automation",
           "Brand identity design",
           "Digital product design",
@@ -81,11 +95,20 @@ export const homeSeo: RouteSeo = {
         "@type": "WebPage",
         "@id": `${SITE_URL}/#webpage`,
         url: `${SITE_URL}/`,
-        name: "KLVR | Creative, Technology, Marketing & Business Solutions",
+        name: "KLVR | Creative Agency for Businesses People Can Trust",
         description:
-          "KLVR builds digital products, brands and growth solutions. Explore software development, creative services, marketing, business advisory and partnerships.",
+          "AI has made it easy for every business to look good. KLVR is a creative agency that helps businesses build the kind of trust that's now hard to find.",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\n+/g, " ") },
+        })),
       },
       {
         "@type": "BreadcrumbList",
@@ -105,9 +128,9 @@ export const homeSeo: RouteSeo = {
 
 export const blogIndexSeo: RouteSeo = {
   path: "/blog",
-  title: "KLVR Insights | Creative, Technology & Growth Thinking",
+  title: "Blog | KLVR",
   description:
-    "Insights from KLVR on creative strategy, technology, marketing, business growth, products and strategic partnerships.",
+    "Honest writing from KLVR about trust, branding, websites and growing a business.",
   canonical: `${SITE_URL}/blog`,
   image: DEFAULT_IMAGE,
   robots: "index, follow",
@@ -116,73 +139,81 @@ export const blogIndexSeo: RouteSeo = {
     "@type": "CollectionPage",
     "@id": `${SITE_URL}/blog#webpage`,
     url: `${SITE_URL}/blog`,
-    name: "KLVR Insights | Creative, Technology & Growth Thinking",
+    name: "Blog | KLVR",
     description:
-      "Insights from KLVR on creative strategy, technology, marketing, business growth, products and strategic partnerships.",
+      "Honest writing from KLVR about trust, branding, websites and growing a business.",
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#organization` },
   },
 };
 
-export const landingPageSeo: RouteSeo[] = landingPages.map((page) => ({
-  path: page.slug,
-  title: page.title,
-  description: page.metaDescription,
-  canonical: `${SITE_URL}${page.slug}`,
-  image: DEFAULT_IMAGE,
-  robots: "index, follow",
-  jsonLd: {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": `${SITE_URL}${page.slug}#webpage`,
-        url: `${SITE_URL}${page.slug}`,
-        name: page.title,
-        description: page.metaDescription,
-        isPartOf: { "@id": `${SITE_URL}/#website` },
-        about: { "@id": `${SITE_URL}/#organization` },
+function page(path: string, title: string, description: string, extra: object[] = []): RouteSeo {
+  const canonical = `${SITE_URL}${path}`;
+  return {
+    path,
+    title,
+    description,
+    canonical,
+    image: DEFAULT_IMAGE,
+    robots: "index, follow",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${canonical}#webpage`,
+          url: canonical,
+          name: title,
+          description,
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
+        },
+        ...extra,
+      ],
+    },
+  };
+}
+
+function entryPage(entry: Entry, path: string, parent: string, parentPath: string): RouteSeo {
+  const canonical = `${SITE_URL}${path}`;
+  return page(path, entry.seoTitle, entry.seoDescription, [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: parent, item: `${SITE_URL}${parentPath}` },
+        { "@type": "ListItem", position: 3, name: entry.name, item: canonical },
+      ],
+    },
+    {
+      "@type": "Service",
+      "@id": `${canonical}#service`,
+      name: entry.name,
+      description: entry.seoDescription,
+      serviceType: entry.name,
+      provider: { "@id": `${SITE_URL}/#organization` },
+      areaServed: ["Nigeria", "Worldwide"],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: entry.name,
+        itemListElement: entry.parts.map((part) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: part.title, description: part.text },
+        })),
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${SITE_URL}${page.slug}#breadcrumbs`,
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: `${SITE_URL}/`,
-          },
-          ...(page.slug.startsWith("/solutions/")
-            ? [
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Solutions",
-                  item: `${SITE_URL}/solutions/technology`,
-                },
-              ]
-            : []),
-          {
-            "@type": "ListItem",
-            position: page.slug.startsWith("/solutions/") ? 3 : 2,
-            name: page.h1,
-            item: `${SITE_URL}${page.slug}`,
-          },
-        ],
-      },
-      {
-        "@type": page.slug === "/products" ? "CollectionPage" : "Service",
-        "@id": `${SITE_URL}${page.slug}#primary`,
-        name: page.h1,
-        description: page.intro,
-        provider: { "@id": `${SITE_URL}/#organization` },
-        areaServed: ["Nigeria", "Worldwide"],
-        serviceType: page.eyebrow,
-      },
-    ],
-  },
-}));
+    },
+  ]);
+}
+
+export const structureSeo: RouteSeo[] = [
+  page("/services", "Services: Branding, Web Design, Content and More | KLVR", "See what KLVR does: branding, web design, content, marketing and software for businesses in Nigeria and around the world."),
+  ...services.map((e) => entryPage(e, servicePath(e), "Services", "/services")),
+  page("/industries", "Industries We Work With | KLVR", "KLVR works with events, musicians, creatives, startups, Web3 teams and small businesses in Nigeria and around the world."),
+  ...industries.map((e) => entryPage(e, industryPath(e), "Industries", "/industries")),
+  page("/agency", "About KLVR, a Creative Agency in Lagos | KLVR", "KLVR is a creative and technology agency in Lagos, Nigeria, run by its founders Saviour and James. See what we believe and how we work."),
+  page("/careers", "Careers | KLVR", "Work with KLVR, a creative and technology agency in Lagos, Nigeria."),
+  page("/contact", "Contact KLVR | Start a Project", "Tell KLVR about your business and what you want more of. We are a creative and technology agency based in Lagos, Nigeria."),
+];
 
 export const projectsIndexSeo: RouteSeo = {
   path: "/products",
@@ -303,7 +334,7 @@ export const projectDetailSeo: RouteSeo[] = projects.map((project) => {
 
 export const blogPostSeo: RouteSeo[] = blogPosts.map((post) => ({
   path: `/blog/${post.slug}`,
-  title: `${post.title} | KLVR Insights`,
+  title: `${post.title} | KLVR`,
   description: post.description,
   canonical: `${SITE_URL}/blog/${post.slug}`,
   image: post.image,
@@ -332,7 +363,7 @@ export const notFoundSeo: RouteSeo = {
 
 export const publicRoutes: RouteSeo[] = [
   homeSeo,
-  ...landingPageSeo.filter((route) => route.path !== "/products"),
+  ...structureSeo,
   projectsIndexSeo,
   ...projectDetailSeo,
   blogIndexSeo,

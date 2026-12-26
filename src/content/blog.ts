@@ -2,6 +2,57 @@ import type { BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
   {
+    _id: "blog-what-is-ai-slop",
+    slug: "what-is-ai-slop-and-how-it-costs-your-business",
+    title: "What Is AI Slop, and How Does It Cost Your Business Customers?",
+    category: "TRUST / BRAND",
+    description:
+      "AI slop is content that looks fine but says nothing real. Here is how to spot it on your own website, why it makes customers doubt you, and how to fix it.",
+    readTime: "4 min read",
+    date: "2026-12-26",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "AI slop is content that was put out quickly, looks fine at first, and says nothing real. On a business website, it's the kind of writing that could belong to any company in the world. It costs you customers because people start to wonder whether there's a real business behind it.",
+    sections: [
+      {
+        heading: "Looking good used to mean something",
+        paragraphs: [
+          "Some years ago, a clean website told people you were serious, because it cost money and effort to get one. Today anybody can have one in an afternoon. That's a good thing for small businesses, but it also means a nice website doesn't prove anything anymore.",
+          "Think about the last time you wanted to pay somebody you found online. You probably didn't stop at the design. You looked for real pictures, checked if anybody had used them before, and maybe called the number just to hear who would pick up.",
+        ],
+      },
+      {
+        heading: "How to spot slop on your own website",
+        paragraphs: [
+          "Take any sentence from your homepage and put your competitor's name in it. If it still makes sense, that sentence isn't helping you. \"We deliver world-class solutions tailored to your needs\" can be said by a caterer, a bank or a car wash.",
+          "Then look at your pictures. Are those your workers and your shop, or are they smiling strangers in an office you've never entered? Customers notice this faster than we think.",
+          "Lastly, check your reviews. If they have no names, no details and all sound like the same person, people will assume you wrote them.",
+        ],
+      },
+      {
+        heading: "Why it costs you customers",
+        paragraphs: [
+          "Most people won't tell you that your website made them doubt you. They'll just close it and message somebody else. This matters even more if customers pay you before they get anything, like event vendors, schools and online stores.",
+          "I think that's the most painful part of it. You can be very good at your work and still lose people, because what they saw online didn't feel like you.",
+        ],
+      },
+      {
+        heading: "How to fix it",
+        paragraphs: [
+          "Start with what's true and specific. Say what you do, where you do it and who you do it for. \"We cook party jollof for 50 to 500 guests in Surulere\" is simple, but it tells a customer more than a full page of big words.",
+          "Use your own photos, even if they're taken with a phone. Ask your last five customers for a short review and let them use their own words. Put a real name and a number that somebody will actually pick up.",
+          "Then read everything out loud. If you would never say it to a customer standing in front of you, change it.",
+        ],
+      },
+      {
+        heading: "Where KLVR comes in",
+        paragraphs: [
+          "This is the work we do at KLVR. We help businesses take out the generic parts and put the real ones back, from the words and photos to reviews, Google and the website itself. If you'd like us to look at yours, send us an email at klvrcorp@gmail.com.",
+        ],
+      },
+    ],
+  },
+  {
     _id: "blog-tys-story-led-drone-shows",
     slug: "story-led-drone-shows-tys",
     title: "Why We Built TYS: Drone Shows That Tell a Story, Not Just a Pattern",

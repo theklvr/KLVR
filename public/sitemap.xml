@@ -6,32 +6,77 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/solutions/technology</loc>
+    <loc>https://www.theklvr.com/services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/solutions/creative</loc>
+    <loc>https://www.theklvr.com/services/branding</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/solutions/strategy-growth</loc>
+    <loc>https://www.theklvr.com/services/web-design</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/solutions/web3</loc>
+    <loc>https://www.theklvr.com/services/content</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/solutions/drone-experiences</loc>
+    <loc>https://www.theklvr.com/services/marketing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.theklvr.com/partnerships</loc>
+    <loc>https://www.theklvr.com/services/software</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries/events-and-drone-shows</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries/music-and-entertainment</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries/creatives</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries/web3-and-startups</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/industries/small-businesses</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/agency</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/careers</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -79,6 +124,11 @@
     <loc>https://www.theklvr.com/blog</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theklvr.com/blog/what-is-ai-slop-and-how-it-costs-your-business</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.theklvr.com/blog/story-led-drone-shows-tys</loc>

@@ -25,7 +25,7 @@ function escapeAttr(value) {
 
 function metaTags(route) {
   const jsonLd = route.jsonLd
-    ? `\n    <script type="application/ld+json">${JSON.stringify(route.jsonLd)}</script>`
+    ? `\n    <script type="application/ld+json" data-klvr-jsonld="true">${JSON.stringify(route.jsonLd)}</script>`
     : "";
   return `    <title>${route.title}</title>
     <meta name="description" content="${escapeAttr(route.description)}" />
@@ -57,8 +57,8 @@ function replaceHead(html, route) {
     .replace(/    <script type="application\/ld\+json">[\s\S]*?<\/script>\n?/g, "");
 
   return withoutManagedHead.replace(
-    /    <meta name="theme-color" content="#020504" \/>/,
-    `${metaTags(route)}\n    <meta name="theme-color" content="#020504" />`,
+    /    <meta name="theme-color" content="#EEEEEE" \/>/,
+    `${metaTags(route)}\n    <meta name="theme-color" content="#EEEEEE" />`,
   );
 }
 

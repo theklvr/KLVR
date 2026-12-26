@@ -1,33 +1,45 @@
 # KLVR
 
-> KLVR is a creative, technology, marketing and business solutions company that creates, builds, connects and grows. KLVR helps founders, businesses, brands and organizations solve problems through digital products, software, automation, branding, marketing, business advisory, Web3 ecosystem growth and strategic partnerships.
+> KLVR is a creative and technology agency started in 2020, working from Lagos, Nigeria and Oklahoma City, USA. It believes that AI has made it easy for every business to look good, so looking good doesn't prove anything anymore, and people trust what feels real and human. KLVR helps businesses avoid AI slop, reach people across the world and build the kind of trust that's now hard to find.
 
-## What we do
+## What KLVR believes
 
-- KLVR Solutions: software, web and platform development, AI integrations, automation, brand identity, creative direction, digital marketing, growth strategy, business consulting and Web3 ecosystem support
-- KLVR Products: owned digital products, platforms and tools, including Blocly
-- TYS (Tell Your Story), https://tellyourstory.theklvr.com: KLVR's drone experiences service. Story-led drone light shows, butterfly drones and drone gift boxes for weddings, proposals, birthdays, brand launches, church, school and public celebrations across Nigeria, based in Lagos, with Africa on request. Every TYS show is designed around the story and purpose of the event, not only its look. Light shows are flown by a licensed operating partner.
-- KLVR Partnerships: strategic collaborations with specialist operators and industry partners
-- KLVR Ventures: emerging research, product development, new business initiatives and commercial partnership exploration
+AI has made it easy for every business to look good, so looking good doesn't prove anything anymore. The bar for quality is now very high, and people trust what feels real and human. Don't lose your customers' trust over AI slop you could have avoided. Join us at KLVR, and let's take your business to people across the world and build the kind of trust that's now hard to find.
 
-## Public pages
+## Facts
 
-- Technology solutions: https://www.theklvr.com/solutions/technology
-- Creative solutions: https://www.theklvr.com/solutions/creative
-- Strategy, Growth & Advisory: https://www.theklvr.com/solutions/strategy-growth
-- Web3 marketing, partnerships and ecosystem growth: https://www.theklvr.com/solutions/web3
-- Drone experiences (TYS): https://www.theklvr.com/solutions/drone-experiences
-- TYS website: https://tellyourstory.theklvr.com (full detail: https://tellyourstory.theklvr.com/llms.txt)
-- Products: https://www.theklvr.com/products
-- Partnerships: https://www.theklvr.com/partnerships
-- Insights: https://www.theklvr.com/blog
+- Started in 2020, team of 15
+- 83 projects completed by the team
+- Named Top Innovator by Federal University Lokoja (FUL), and Website of the Day
+- Founders: Saviour (technical lead) and James (creative director)
 
-## Who we serve
+## Services
 
-Startups, businesses, Web3 projects, organizations, entrepreneurs and partners in Nigeria and worldwide where the collaboration is a strong fit.
+- Branding (strategy, naming, logos, identity): https://www.theklvr.com/services/branding
+- Web design and development: https://www.theklvr.com/services/web-design
+- Content (copywriting, photo, video, social media): https://www.theklvr.com/services/content
+- Marketing (SEO, Google Business, campaigns): https://www.theklvr.com/services/marketing
+- Software (web apps, business systems, automation): https://www.theklvr.com/services/software
+
+## Industries
+
+- Events and drone shows, through TYS (Tell Your Story): https://www.theklvr.com/industries/events-and-drone-shows and https://tellyourstory.theklvr.com. Light shows are flown by a licensed operating partner.
+- Music and entertainment: https://www.theklvr.com/industries/music-and-entertainment
+- Creatives and portfolios: https://www.theklvr.com/industries/creatives
+- Web3 and startups: https://www.theklvr.com/industries/web3-and-startups
+- Small businesses: https://www.theklvr.com/industries/small-businesses
+
+## More
+
+- Work: https://www.theklvr.com/products
+- About the agency: https://www.theklvr.com/agency
+- Blog: https://www.theklvr.com/blog
+- What is AI slop, and how does it cost your business customers: https://www.theklvr.com/blog/what-is-ai-slop-and-how-it-costs-your-business
 
 ## Contact
 
-- Website: https://www.theklvr.com/
+- Locations: Lagos, Nigeria and Oklahoma City, USA
+- Contact page: https://www.theklvr.com/contact
+- Phone: +234 913 135 2366
 - Email: klvrcorp@gmail.com
 - X (Twitter): https://x.com/theKlvr

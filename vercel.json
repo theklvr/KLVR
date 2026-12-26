@@ -1,4 +1,36 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/solutions/technology",
+      "destination": "/services/software",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/creative",
+      "destination": "/services/branding",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/strategy-growth",
+      "destination": "/services/marketing",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/web3",
+      "destination": "/industries/web3-and-startups",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/drone-experiences",
+      "destination": "/industries/events-and-drone-shows",
+      "permanent": true
+    },
+    {
+      "source": "/partnerships",
+      "destination": "/agency",
+      "permanent": true
+    }
+  ]
 }

@@ -61,22 +61,22 @@ export const projects: Project[] = [
     name: "Blocly",
     liveUrl: "https://blocly.click",
     previewImage: "/images/projects/blocly.webp",
-    category: "Marketing software",
+    category: "Web3 learning platform",
     shortDescription:
-      "Blocly is a KLVR product focused on helping teams create marketing funnels and campaign building blocks faster.",
+      "Blocly is our own product. It teaches people Web3 through structured courses, interactive lessons and a certificate.",
     fullDescription:
-      "Blocly is a KLVR-built digital product for assembling marketing funnels, launch assets and reusable campaign blocks with less friction.",
+      "Blocly is our own product. It teaches people Web3 through structured courses, interactive lessons and a certificate.",
     overview: [
-      "Blocly sits inside KLVR's own product ecosystem. It is designed around the recurring need to move from a campaign idea to a usable marketing flow without rebuilding the same structure each time.",
-      "The project connects KLVR's technology, product strategy and marketing thinking. Public information supports describing Blocly as a KLVR product, while specific performance claims are intentionally omitted until they can be verified.",
+      "Learning Web3 can be confusing because most of the information is scattered and written for people who already understand it. Blocly puts it into courses you can follow from the beginning.",
+      "We came up with the product, designed it and built it ourselves.",
     ],
     services: ["Product strategy", "Interface design", "Web application development"],
     technologies: ["Web application"],
-    industry: "Marketing technology",
+    industry: "Education technology",
     relationshipToKLVR: "owned-product",
     seoTitle: "Blocly | Projects & Work | KLVR",
     seoDescription:
-      "Explore Blocly, a KLVR product for marketing funnel and campaign block creation, with project context, services and live website access.",
+      "Blocly is our own product. It teaches people Web3 through structured courses, interactive lessons and a certificate.",
   },
   {
     id: "project-questify",
@@ -84,43 +84,41 @@ export const projects: Project[] = [
     name: "Questify",
     liveUrl: "https://questifyio.com",
     previewImage: "/images/projects/questify.webp",
-    category: "Digital product",
+    category: "Paid tasks platform",
     shortDescription:
-      "Questify is a public digital product website included in KLVR's selected projects and work.",
+      "Questify is a platform where brands post paid tasks and creators complete them to earn and build a portfolio.",
     fullDescription:
-      "Questify is a selected digital project presented as part of KLVR's broader products and work portfolio.",
+      "Questify is a platform where brands post paid tasks and creators complete them to earn and build a portfolio.",
     overview: [
-      "Questify is included in this portfolio as a live digital product experience. The case-study page keeps the public explanation intentionally focused on what can be verified from the deployed website and KLVR's selected-work context.",
-      "KLVR's role is presented as project work rather than company ownership. More specific product, client or technical details should be added only when they are confirmed.",
+      "Brands and project teams write a task, set the reward and the deadline, and pick from the entries they get. Creators can do writing, design, video or social media tasks and keep the work as proof of what they can do.",
     ],
     services: ["Digital product support", "Website experience", "Project presentation"],
-    industry: "Digital product",
+    industry: "Creator economy",
     relationshipToKLVR: "client-project",
     seoTitle: "Questify | Projects & Work | KLVR",
     seoDescription:
-      "Explore Questify in KLVR's projects and work portfolio, including project context, services and a link to the live website.",
+      "Questify is a platform where brands post paid tasks and creators complete them to earn and build a portfolio.",
   },
   {
     id: "project-lasemaroni",
     slug: "lasemaroni",
-    name: "Lasemaroni",
+    name: "Làse Maroni",
     liveUrl: "https://lasemaroni.vercel.app/",
     previewImage: "/images/projects/lasemaroni.webp",
-    category: "Brand website",
+    category: "Artist website",
     shortDescription:
-      "Lasemaroni is a public-facing brand website selected for KLVR's work portfolio.",
+      "Làse Maroni is a rapper, singer and sound engineer. We built the website that brings his music, videos and story together.",
     fullDescription:
-      "Lasemaroni is a brand-focused website experience included in KLVR's selected work.",
+      "Làse Maroni is a rapper, singer and sound engineer. We built the website that brings his music, videos and story together.",
     overview: [
-      "Lasemaroni is represented here as a brand website with an emphasis on digital presence and public presentation. The portfolio copy avoids unverified ownership, performance or client-result claims.",
-      "The work fits KLVR's creative and technology practice: shaping a clear public web presence and presenting the project through a polished digital interface.",
+      "The design is loud on purpose. His name fills the screen, his photo stands right in the middle of it, and handwritten notes keep it personal, because a musician's website should feel like the person making the music.",
     ],
     services: ["Website design", "Frontend development", "Digital presentation"],
-    industry: "Brand and creative",
+    industry: "Music",
     relationshipToKLVR: "client-project",
-    seoTitle: "Lasemaroni | Projects & Work | KLVR",
+    seoTitle: "Làse Maroni | Projects & Work | KLVR",
     seoDescription:
-      "Explore Lasemaroni in KLVR's projects and work portfolio, with project overview, services and live website access.",
+      "Làse Maroni is a rapper, singer and sound engineer. We built the website that brings his music, videos and story together.",
   },
   {
     id: "project-purifix-photography",
@@ -130,19 +128,18 @@ export const projects: Project[] = [
     previewImage: "/images/projects/purifix-photography.webp",
     category: "Photography portfolio",
     shortDescription:
-      "Purifix Photography is a portfolio website built to present photography work through a focused web experience.",
+      "Purifix is a photography studio. We built a portfolio that lets the photos do most of the talking.",
     fullDescription:
-      "Purifix Photography is a visual portfolio website for presenting photography work and public-facing creative services.",
+      "Purifix is a photography studio. We built a portfolio that lets the photos do most of the talking.",
     overview: [
-      "Purifix Photography serves as a digital portfolio for a photography practice. Its purpose is to make visual work easier to browse, understand and trust from a public web presence.",
-      "KLVR presents this as selected project work rather than an owned product. The case study focuses on verified context: a live photography portfolio website and the services needed to bring that type of experience online.",
+      "When you hire a photographer, the pictures are the proof. So the website opens on a full-screen portrait, keeps the words short, and gives visitors a clear way to book.",
     ],
     services: ["Portfolio website", "Visual presentation", "Frontend development"],
     industry: "Photography",
     relationshipToKLVR: "client-project",
     seoTitle: "Purifix Photography | Projects & Work | KLVR",
     seoDescription:
-      "Explore Purifix Photography, a selected KLVR portfolio website project with overview, services and live website access.",
+      "Purifix is a photography studio. We built a portfolio that lets the photos do most of the talking.",
   },
   {
     id: "project-treasurense",
@@ -150,21 +147,20 @@ export const projects: Project[] = [
     name: "Treasurense",
     liveUrl: "https://treasurense.vercel.app/",
     previewImage: "/images/projects/treasurense.webp",
-    category: "Personal portfolio",
+    category: "Model portfolio",
     shortDescription:
-      "Treasurense is a personal portfolio website for presenting creative work and public profile context.",
+      "Treasure is a model. We built her portfolio to feel like opening the first issue of a magazine.",
     fullDescription:
-      "Treasurense is a personal portfolio website designed around presentation, visibility and a polished public profile.",
+      "Treasure is a model. We built her portfolio to feel like opening the first issue of a magazine.",
     overview: [
-      "Treasurense gives a personal brand a dedicated web presence. The project fits KLVR's creative-technology work because it combines visual presentation, public positioning and responsive frontend delivery.",
-      "The page avoids assuming ownership or business outcomes. It describes the live project as selected work and keeps the focus on the website experience visitors can inspect directly.",
+      "It opens on a black and white cover with her name across it, marked as Issue No. 01. The rest of the website follows the same idea, so a casting team gets a feel for her before they read anything.",
     ],
     services: ["Personal website", "Creative direction support", "Frontend development"],
-    industry: "Personal brand",
+    industry: "Modelling",
     relationshipToKLVR: "client-project",
     seoTitle: "Treasurense | Projects & Work | KLVR",
     seoDescription:
-      "Explore Treasurense, a selected KLVR personal portfolio website project with context, services and a live website link.",
+      "Treasure is a model. We built her portfolio to feel like opening the first issue of a magazine.",
   },
   {
     id: "project-cece-the-designer",
@@ -174,19 +170,18 @@ export const projects: Project[] = [
     previewImage: "/images/projects/cece-the-designer.webp",
     category: "Designer portfolio",
     shortDescription:
-      "Cece the Designer is a portfolio website for presenting design identity and creative work.",
+      "Cece is a graphic and brand designer. We built her a portfolio that is as bold as her work.",
     fullDescription:
-      "Cece the Designer is a designer portfolio website created to support a clear, editorial digital presence.",
+      "Cece is a graphic and brand designer. We built her a portfolio that is as bold as her work.",
     overview: [
-      "Cece the Designer is included as a portfolio website for a creative professional. The project centers on presenting design work and identity through a dedicated public website.",
-      "KLVR's portfolio treatment is careful about attribution: this is shown as selected project work, not as a KLVR-owned product. Confirmed details can be expanded later without changing the shared data structure.",
+      "Designers are hard to build for because they notice everything. We went with big type, a dark background and one bright green, and kept the focus on her identity, packaging and digital work.",
     ],
     services: ["Designer portfolio", "Website experience", "Frontend development"],
     industry: "Design",
     relationshipToKLVR: "client-project",
     seoTitle: "Cece the Designer | Projects & Work | KLVR",
     seoDescription:
-      "Explore Cece the Designer, a selected KLVR designer portfolio website project with overview, services and live website access.",
+      "Cece is a graphic and brand designer. We built her a portfolio that is as bold as her work.",
   },
 ];
 
