@@ -2,6 +2,276 @@ import type { BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
   {
+    _id: "blog-website-cost-nigeria",
+    slug: "how-much-does-a-website-cost-in-nigeria",
+    title: "How Much Does a Website Cost in Nigeria?",
+    category: "WEBSITES",
+    description:
+      "What Nigerian agencies say they charge for websites in 2026, why the prices are so different, and how to tell what you're really paying for.",
+    readTime: "5 min read",
+    date: "2026-12-27",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "In 2026, most Nigerian web agencies that publish their prices say a small business website costs somewhere between ₦150,000 and ₦700,000. Online stores usually start around ₦450,000 and can go up to about ₦3 million, and custom software often starts from ₦1.5 million. Those are other agencies' published prices and not a quote from us, but they'll help you know if what you've been told is normal.",
+    sections: [
+      {
+        heading: "Where these numbers come from",
+        paragraphs: [
+          "We compared price guides published in 2026 by three Nigerian agencies, which are SilvaCreate, Zozzah and Inventrium. For a small business website, SilvaCreate says ₦250,000 to ₦700,000, Inventrium says ₦250,000 to ₦650,000, and Zozzah says ₦150,000 to ₦400,000 for a basic one.",
+          "They don't agree on everything, and that's useful to know too. There isn't one correct price for a website in Nigeria, so be careful with anyone who tells you there is.",
+        ],
+      },
+      {
+        heading: "Why two people can quote you very different prices",
+        paragraphs: [
+          "One person may be planning to change the colours and the name on a design they already have. Another may be planning to sit with you, write the words, take photos and design something for your business alone. Both of them will call it a website.",
+          "The number of pages matters, but it's usually not the biggest thing. What costs more is the work around it, like writing, photography, taking payments, bookings, or connecting the site to something you already use.",
+        ],
+      },
+      {
+        heading: "The part many people forget",
+        paragraphs: [
+          "You'll pay for your domain name and hosting every year. Zozzah tells people to plan for about ₦80,000 to ₦100,000 a year for both. Many of these services are priced in dollars, so the naira amount can change from one year to the next.",
+          "Ask who will fix things after the website goes live and what it will cost. If nobody has talked about it, you may only find out on the day something breaks.",
+        ],
+      },
+      {
+        heading: "What to ask before you pay",
+        paragraphs: [
+          "Ask what is included, how many times you can request changes, who is writing the words, and when it will be ready. Then ask whose name the domain will be registered in, and make sure the answer is yours.",
+          "After that, open two or three websites they've already built, using your own phone. I think that tells you more than any price list can.",
+        ],
+      },
+      {
+        heading: "Should you just go for the cheapest one?",
+        paragraphs: [
+          "Sometimes, yes. If you only need one page with your phone number, your location and a few photos, you don't need to spend a lot.",
+          "It's different when people pay you before they get anything, or when they have to trust you with something important. If your website makes even a few of them doubt you, you could lose more than you saved.",
+        ],
+      },
+      {
+        heading: "How we price websites at KLVR",
+        paragraphs: [
+          "We ask what your business does and what you want the website to help you with, and then we give you one price for that work in writing. If you've already received a quote from somebody else, you can send it to us and we'll explain what it covers, even if you end up working with them.",
+        ],
+      },
+    ],
+  },
+  {
+    _id: "blog-show-up-on-google",
+    slug: "how-to-get-your-business-to-show-up-on-google-in-nigeria",
+    title: "How to Get Your Business to Show Up on Google in Nigeria",
+    category: "GOOGLE / MARKETING",
+    description:
+      "A simple guide for Nigerian business owners who want to show up on Google Search and Maps, starting with the free things you can do this week.",
+    readTime: "5 min read",
+    date: "2026-12-27",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "The best place to start is a free Google Business Profile. It's what puts your name, phone number, photos and reviews on Google Search and Maps when somebody nearby looks for what you sell. You don't need a website to have one, and you can't pay Google to rank you higher in those local results.",
+    sections: [
+      {
+        heading: "How Google decides who to show",
+        paragraphs: [
+          "Google says local results depend mainly on three things. The first is how well your business matches what the person typed. The second is how close you are to them. The third is how well known your business is, and that includes your reviews and what other websites say about you.",
+          "You can't change how far you are from a customer, but you can work on the other two.",
+        ],
+      },
+      {
+        heading: "Fill in your profile properly",
+        paragraphs: [
+          "Use the exact name people know you by. Choose the category that describes what you really do, because a cake shop that is listed as a restaurant will be harder to match with someone searching for birthday cakes. Add your opening hours, your phone number and the areas you serve.",
+          "Google will also ask you to verify that the business is yours. Please don't skip this, because Google says verified businesses are more likely to show up in search results.",
+        ],
+      },
+      {
+        heading: "Use photos of your real place and your real work",
+        paragraphs: [
+          "Show your shop front so people can find it. Show the food you cooked, the hair you made or the furniture you finished last week. They don't have to be perfect photos. Customers just want to see that you exist and that the work is yours.",
+        ],
+      },
+      {
+        heading: "Ask for reviews the right way",
+        paragraphs: [
+          "Google says more reviews and better ratings can help you rank higher. The easiest time to ask is right after a customer thanks you. Send them the link on WhatsApp and tell them to write it in their own words.",
+          "Don't buy reviews, and don't write them yourself. People can usually tell, Google can remove them, and it makes the real ones look fake too.",
+        ],
+      },
+      {
+        heading: "Make your website answer real questions",
+        paragraphs: [
+          "Think of what customers ask you on the phone every week, like how much it costs, how long it takes and whether you deliver to their side of town. Give each important question a clear answer on your website. That's what people type into Google, and it's also what they now ask ChatGPT and Gemini.",
+          "Say where you are as well. \"We repair generators in Ikeja\" is a much better sentence than \"We provide quality power solutions\".",
+        ],
+      },
+      {
+        heading: "How long it takes",
+        paragraphs: [
+          "Your profile can start to help soon after it's verified, but a website usually takes longer, and nobody can promise you the first position. If somebody guarantees it, ask them how, because Google itself doesn't offer that.",
+          "If you'd like somebody to look at your profile and your website with you, send us an email at klvrcorp@gmail.com and tell us what you sell.",
+        ],
+      },
+    ],
+  },
+  {
+    _id: "blog-portfolio-no-clients",
+    slug: "how-to-build-a-design-portfolio-without-clients",
+    title: "How to Build a Design Portfolio When You Don't Have Clients Yet",
+    category: "FOR DESIGNERS",
+    description:
+      "You don't need paying clients to show what you can do. Here is how a new designer can build an honest portfolio that people will take seriously.",
+    readTime: "5 min read",
+    date: "2026-12-27",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "You can build a good portfolio without a single paying client. Choose three real problems around you, solve them properly, and explain how you thought about each one. The only rule is that you should always say when a project was practice, because it's hard for people to trust you again after they catch you pretending.",
+    sections: [
+      {
+        heading: "Look for problems close to you",
+        paragraphs: [
+          "Many new designers redesign Spotify or Nike. The trouble is that you don't know what those companies are struggling with, so you end up only changing how things look.",
+          "Look at the woman who sells food near your hostel instead. Maybe her menu is hard to read, or new customers can't find her on Google. You can walk over and ask her, which means you'll be solving a real problem for somebody who can tell you if it worked.",
+        ],
+      },
+      {
+        heading: "Three good projects are enough",
+        paragraphs: [
+          "Nobody will go through twenty flyers. It's better to show three projects that you can talk about for ten minutes each. If you can, make them different from one another, like a brand, a website and something printed.",
+        ],
+      },
+      {
+        heading: "Explain what you were thinking",
+        paragraphs: [
+          "Under each project, write what the problem was, what you tried first, why it didn't work and what you did next. Use the same words you would use if you were telling a friend.",
+          "This matters more now than it did before. Anyone can bring out a nice picture, so people want to know if there's a person behind it who can make decisions. Your rough sketches and the versions you threw away can prove that better than the final design.",
+        ],
+      },
+      {
+        heading: "Be honest about practice work",
+        paragraphs: [
+          "Write \"personal project\" or \"practice project\" beside it. It won't count against you as much as you think. What will hurt you is putting a famous logo on your page and hoping nobody asks.",
+        ],
+      },
+      {
+        heading: "Should you work for free?",
+        paragraphs: [
+          "You can do it once or twice if you choose the person and both of you agree on what you'll do and when it ends. Ask for something in return, like a review with their real name or an introduction to another business owner.",
+          "If somebody with money keeps promising you exposure, you're allowed to say no.",
+        ],
+      },
+      {
+        heading: "Then let people see it",
+        paragraphs: [
+          "Put the work on a simple page that opens quickly on a phone, and make it easy to contact you. After that, send it to people one by one and tell each of them why you're writing. It's slower than posting and waiting, but people are more likely to answer you.",
+          "We like seeing honest work at KLVR too. If you'd like to show us yours, there's an email address on our careers page.",
+        ],
+      },
+    ],
+  },
+  {
+    _id: "blog-price-design-work",
+    slug: "how-to-price-design-work-in-nigeria",
+    title: "How to Price Your Design Work in Nigeria",
+    category: "FOR DESIGNERS",
+    description:
+      "A simple way for freelance designers in Nigeria to work out a fair price, explain it to clients and stop losing money on endless changes.",
+    readTime: "5 min read",
+    date: "2026-12-27",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "Start with what you need to earn in a month, divide it by the hours you can really work for clients, and use that to find the lowest price you can accept for a job. Then look at how much the work is worth to the client and move up from there. If you only copy what other designers charge, you may be copying somebody who is also losing money.",
+    sections: [
+      {
+        heading: "Find your lowest price first",
+        paragraphs: [
+          "Let's say you need ₦300,000 a month to pay for rent, food, data, light and your tools. You may work every day, but you also spend time looking for clients, sending messages and learning, so maybe only 80 of those hours are paid for. That means an hour of your time has to bring in at least ₦3,750.",
+          "If a logo will take you 20 hours with the meetings and the changes, anything below ₦75,000 means you're paying to work. Your own numbers will be different, so use yours and not these.",
+        ],
+      },
+      {
+        heading: "Then think about what it's worth to them",
+        paragraphs: [
+          "A logo for someone who is just starting to sell from home isn't the same job as a logo for a company with five branches. The bigger company will use it in more places, more people have to agree on it, and a mistake will cost them more. It's fair for the price to be different.",
+        ],
+      },
+      {
+        heading: "Give one clear price in writing",
+        paragraphs: [
+          "Most clients don't want to hear about your hours. Tell them what they'll get, when they'll get it, how many rounds of changes are included and what it costs. If they want something extra later, you can both look back at what you agreed on.",
+          "I think this is what saves most friendships in this work.",
+        ],
+      },
+      {
+        heading: "Ask for part of the money first",
+        paragraphs: [
+          "It's normal to collect a part before you start and the rest before you hand over the final files. A client who is serious will understand. If somebody gets angry because you asked for a deposit, it's better to find that out on the first day.",
+        ],
+      },
+      {
+        heading: "When they say it's too expensive",
+        paragraphs: [
+          "Don't rush to drop the price. Ask what they were hoping to spend, and then take something out of the job to match it. You can do the logo now and leave the flyers for later.",
+          "If you do the same work for less money, you've told them that the first price wasn't real.",
+        ],
+      },
+      {
+        heading: "Raise your price slowly",
+        paragraphs: [
+          "When people say yes without thinking about it, your price is probably low. Raise it a little for the next new client and see what happens. You don't have to announce anything.",
+        ],
+      },
+    ],
+  },
+  {
+    _id: "blog-designs-feel-human",
+    slug: "how-to-make-your-designs-feel-human",
+    title: "Why So Many Designs Look the Same Now, and How to Make Yours Feel Human",
+    category: "FOR DESIGNERS",
+    description:
+      "Many websites and flyers have started to look like one another. Here is why it happens and what a designer can do to make work that feels like it came from a person.",
+    readTime: "4 min read",
+    date: "2026-12-27",
+    image: "https://www.theklvr.com/og-image.png",
+    intro:
+      "Designs feel human when they contain something that could only have come from that one business, like its real photos, the way its owner talks, or a detail you noticed when you visited. They start to look the same when we skip that part and go straight to making something nice.",
+    sections: [
+      {
+        heading: "How everything started to look alike",
+        paragraphs: [
+          "Open five new websites and you'll probably see the same big heading, the same three boxes with small icons and the same smooth colours in the background. Nobody planned it. We all look at the same references and use the same tools, so we end up with the same answers.",
+          "It isn't ugly, and that's the problem. It looks good enough that nobody complains, but a week later nobody remembers whose website it was.",
+        ],
+      },
+      {
+        heading: "Begin with things that already belong to the client",
+        paragraphs: [
+          "Before you open your design tool, ask the client for old photos, their first signboard, voice notes and the messages customers send them. Go to the shop if you can. You'll see colours on the wall and hear words they use every day, and you can build from those.",
+          "When a design starts from there, another business can't just change the logo and use it.",
+        ],
+      },
+      {
+        heading: "Put the real words in early",
+        paragraphs: [
+          "If you design with filler text, you'll make a box and then force the words to fit inside it. Write the real sentences first, even if they're rough, and let the design grow around them.",
+          "Read every line aloud. If the owner would feel shy saying it to a customer, it's not their voice.",
+        ],
+      },
+      {
+        heading: "Let some things be a little imperfect",
+        paragraphs: [
+          "A real photo of the baker with flour on her hands will do more than a perfect picture of a stranger holding bread. You should still take care of the light and the framing. You just don't have to clean away everything that shows it's real.",
+        ],
+      },
+      {
+        heading: "Ask one question before you send it",
+        paragraphs: [
+          "Cover the logo and look at the design again. Can you still tell who it belongs to? If it could be anybody, you're not finished yet.",
+          "This is what we care about most at KLVR, because looking good doesn't prove anything anymore. People trust what feels real, and we think designers are the ones who can bring that back.",
+        ],
+      },
+    ],
+  },
+  {
     _id: "blog-choose-creative-agency-lagos",
     slug: "how-to-choose-a-creative-agency-in-lagos",
     title: "How to Choose a Creative Agency in Lagos",
