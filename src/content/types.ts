@@ -23,15 +23,18 @@ export interface BlogSection {
   paragraphs: string[];
 }
 
-export interface BlogPost {
-  _id: string;
-  title: string;
+/* What every page knows about an article. */
+export interface ArticleSummary {
   slug: string;
+  title: string;
   category: string;
   description: string;
-  readTime: string;
   date: string;
-  image: string;
+  readTime: string;
+}
+
+export interface Article extends ArticleSummary {
   intro: string;
   sections: BlogSection[];
+  sources?: { title: string; url: string }[];
 }

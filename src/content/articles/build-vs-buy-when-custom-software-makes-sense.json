@@ -1,0 +1,41 @@
+{
+  "title": "Should You Buy Software or Build Your Own?",
+  "category": "Software",
+  "description": "Most small businesses should buy software before they build it. Here is how to know when building your own is worth the money.",
+  "date": "2026-05-20",
+  "intro": "For most small businesses, the answer is to buy. If a tool already does what you need, it will be cheaper and ready today. Building your own makes sense when the way you work is truly different, or when the tools you're paying for are costing you more time than they save.",
+  "sections": [
+    {
+      "heading": "Try the simple option first",
+      "paragraphs": [
+        "You may only need a spreadsheet and a good habit. If three people can manage with that, don't build an app yet. You'll also learn what you really need, and that makes the app better if you build one later."
+      ]
+    },
+    {
+      "heading": "Signs that you've outgrown it",
+      "paragraphs": [
+        "You're copying the same information from one place to another every day. Orders are getting lost in WhatsApp chats. One person understands the spreadsheet, and everybody is afraid of the day they'll be sick.",
+        "Another sign is when you're paying for several tools and still doing the most important part by hand."
+      ]
+    },
+    {
+      "heading": "Work out what it costs you now",
+      "paragraphs": [
+        "Count the hours your team spends on it in a week and multiply by what you pay them. Add the mistakes, like orders you had to refund. If that number is small, leave it alone. If it's big, you now know how much a better system is worth to you."
+      ]
+    },
+    {
+      "heading": "If you decide to build",
+      "paragraphs": [
+        "Start with the one thing that hurts the most, and use it for a month before you add anything else. Many software projects fail because people try to build everything at once.",
+        "Ask who will own the code, where your customers' information will be kept, and who will fix it when it breaks."
+      ]
+    },
+    {
+      "heading": "A good developer may talk you out of it",
+      "paragraphs": [
+        "If you explain your problem and the first answer is a big app, be careful. The person you want is the one who asks what you've tried already."
+      ]
+    }
+  ]
+}

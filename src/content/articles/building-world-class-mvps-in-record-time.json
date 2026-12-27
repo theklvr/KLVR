@@ -1,0 +1,40 @@
+{
+  "title": "How to Build the First Version of Your App Without Wasting Money",
+  "category": "Software",
+  "description": "What to put in the first version of an app, what to leave out, and how to find out if people want it before you spend too much.",
+  "date": "2026-04-24",
+  "intro": "The first version of your app should do one useful thing well for a small group of people. If you can explain that one thing in a sentence, you're ready to begin. If you need a full page to explain it, the idea is still too big.",
+  "sections": [
+    {
+      "heading": "Talk to people before you build",
+      "paragraphs": [
+        "Find ten people who have the problem and ask how they deal with it today. Don't start by describing your app, because most people will say it's nice just to be kind to you.",
+        "If they've already spent money or made their own way around the problem, you're on to something."
+      ]
+    },
+    {
+      "heading": "Choose the one thing",
+      "paragraphs": [
+        "Write down every feature you want, and then cross out everything that people can live without in the first month. For a food delivery app, that might mean one area, five sellers and payment on delivery. You can add the rest later."
+      ]
+    },
+    {
+      "heading": "Do some of it by hand",
+      "paragraphs": [
+        "You don't have to automate everything in the beginning. You can match orders yourself on WhatsApp and watch where people get confused. It's tiring, but you'll learn things you could never guess."
+      ]
+    },
+    {
+      "heading": "The parts you shouldn't rush",
+      "paragraphs": [
+        "Passwords, payments and people's private information have to be done properly, even in a small first version. People will forgive a missing feature, but they won't forgive you for losing their money."
+      ]
+    },
+    {
+      "heading": "Decide how you'll judge it",
+      "paragraphs": [
+        "Before you launch, write down what would make you continue. It could be twenty people who come back every week without being reminded. If it doesn't happen, talk to them again before you build more."
+      ]
+    }
+  ]
+}

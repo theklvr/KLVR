@@ -74,10 +74,13 @@ function extensionPath(routePath) {
 }
 
 for (const route of routes) {
+  const slug = route.path.match(/^\/blog\/(.+)/)?.[1];
+  globalThis.__article = slug ? JSON.parse(readFileSync(resolve(distDir, `articles/${slug}.json`), "utf8")) : undefined;
   const appHtml = serverEntry.render(route.path);
+  const articleData = slug ? `<script id="article" type="application/json">${JSON.stringify(globalThis.__article).replaceAll("<", "\\u003c")}</script>` : "";
   const html = replaceHead(template, route).replace(
     '<div id="root"></div>',
-    `<div id="root">${appHtml}</div>`,
+    () => `<div id="root">${appHtml}</div>${articleData}`,
   );
   const file = outputPath(route.path);
   mkdirSync(dirname(file), { recursive: true });
@@ -89,3 +92,8 @@ for (const route of routes) {
   }
   console.log(`prerendered ${route.path}`);
 }
+
+/* AI assistants read this file, so it lists the newest articles too. */
+const list = JSON.parse(readFileSync(resolve(__dirname, "../src/content/article-list.json"), "utf8"));
+const llms = resolve(distDir, "llms.txt");
+writeFileSync(llms, readFileSync(llms, "utf8").replace("{{articles}}", () => list.slice(0, 100).map((a) => `- ${a.title}: https://www.theklvr.com/blog/${a.slug}`).join("\n")));

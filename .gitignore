@@ -6,3 +6,7 @@ coverage/
 .DS_Store
 *.log
 .env*
+
+# Made from src/content/articles on every build
+public/articles
+src/content/article-list.json

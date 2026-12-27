@@ -34,13 +34,10 @@ AI has made it easy for every business to look good, so looking good doesn't pro
 - Work: https://www.theklvr.com/products
 - About the agency: https://www.theklvr.com/agency
 - Blog: https://www.theklvr.com/blog
-- How much a website costs in Nigeria: https://www.theklvr.com/blog/how-much-does-a-website-cost-in-nigeria
-- How to get your business to show up on Google in Nigeria: https://www.theklvr.com/blog/how-to-get-your-business-to-show-up-on-google-in-nigeria
-- How to build a design portfolio without clients: https://www.theklvr.com/blog/how-to-build-a-design-portfolio-without-clients
-- How to price design work in Nigeria: https://www.theklvr.com/blog/how-to-price-design-work-in-nigeria
-- How to make designs feel human: https://www.theklvr.com/blog/how-to-make-your-designs-feel-human
-- How to choose a creative agency in Lagos: https://www.theklvr.com/blog/how-to-choose-a-creative-agency-in-lagos
-- What is AI slop, and how does it cost your business customers: https://www.theklvr.com/blog/what-is-ai-slop-and-how-it-costs-your-business
+
+## Articles
+
+{{articles}}
 
 ## Contact
 

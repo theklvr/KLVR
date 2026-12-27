@@ -1,5 +1,5 @@
 import { awards, faq } from "./home";
-import { blogPosts } from "./blog";
+import { articles } from "./blog";
 import { industries, industryPath, servicePath, services, type Entry } from "./catalog";
 import { projects, projectCanonical, projectPath } from "./projects";
 
@@ -335,19 +335,19 @@ export const projectDetailSeo: RouteSeo[] = projects.map((project) => {
   };
 });
 
-export const blogPostSeo: RouteSeo[] = blogPosts.map((post) => ({
+export const blogPostSeo: RouteSeo[] = articles.map((post) => ({
   path: `/blog/${post.slug}`,
   title: `${post.title} | KLVR`,
   description: post.description,
   canonical: `${SITE_URL}/blog/${post.slug}`,
-  image: post.image,
+  image: DEFAULT_IMAGE,
   robots: "index, follow",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
-    image: post.image,
+    image: DEFAULT_IMAGE,
     datePublished: post.date,
     author: { "@type": "Organization", name: "KLVR", url: `${SITE_URL}/` },
     publisher: { "@type": "Organization", name: "KLVR", url: `${SITE_URL}/` },
