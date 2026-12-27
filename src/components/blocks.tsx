@@ -5,7 +5,7 @@ import { Footer } from "./Footer";
 import { Mark } from "./Mark";
 import { PageSeo } from "./PageSeo";
 import { projectPath, projects } from "../content/projects";
-import { awards, belief, beliefShort, clients, CONTACT_EMAIL, faq, interests, numbers, path as steps, process, stats, strip, tags, workOrder, workTitles } from "../content/home";
+import { awards, belief, beliefShort, clients, CONTACT_EMAIL, faq, interests, numbers, path as steps, process, stats, strip, tags, WHATSAPP, workOrder, workTitles } from "../content/home";
 import { servicePath, services, type Entry } from "../content/catalog";
 
 export const findWork = (slugs: string[]) => slugs.flatMap((s) => projects.filter((p) => p.slug === s));
@@ -350,7 +350,7 @@ export function ProjectForm({ title = "Get in Touch with KLVR", as: Title = "h2"
           ))}
         </fieldset>
         <button type="submit">Send</button>
-        <p role="status">{opened && <>Your email app should be open with your message. If it isn't, write to {CONTACT_EMAIL}.</>}</p>
+        <p role="status">{opened && <>Your email app should be open with your message. If it isn't, write to {CONTACT_EMAIL}. </>}You can also <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">send us a message on WhatsApp</a>.</p>
       </form>
     </section>
   );

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { servicePath, services } from "../content/catalog";
-import { CONTACT_EMAIL, locations, PHONE, PHONE_HREF } from "../content/home";
+import { CONTACT_EMAIL, locations, PHONE, PHONE_HREF, WHATSAPP } from "../content/home";
 import { Mark } from "./Mark";
 
 export function Footer() {
@@ -36,7 +36,7 @@ export function Footer() {
             <a href="https://x.com/theKlvr" target="_blank" rel="noopener noreferrer">X</a>
             <a href="https://tellyourstory.theklvr.com">TYS</a>
             <Link to="/careers">Careers</Link>
-            <a href={`mailto:${CONTACT_EMAIL}`}>Email</a>
+            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <Link to="/contact">Contact</Link>
           </div>
         </div>

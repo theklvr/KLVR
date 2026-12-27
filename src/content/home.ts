@@ -4,6 +4,7 @@ export const CONTACT_EMAIL = "klvrcorp@gmail.com";
 
 export const PHONE = "+234 913 135 2366";
 export const PHONE_HREF = "tel:+2349131352366";
+export const WHATSAPP = `https://wa.me/2349131352366?text=${encodeURIComponent("Hi KLVR, I'd like to talk about a project.")}`;
 export const locations = ["Lagos, Nigeria", "Oklahoma City, USA"];
 
 /* Numbers from James, 26 December 2026. Add a client rating here once there is a public source for it. */
