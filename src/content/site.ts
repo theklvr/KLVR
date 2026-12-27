@@ -72,13 +72,11 @@ export const teamMembers: TeamMember[] = [
     _id: "team-saviour",
     name: "Saviour",
     role: "Co-founder & Technical Lead",
-    image: "/team/saviour.jpg",
   },
   {
     _id: "team-james",
     name: "James",
     role: "Co-founder & Creative Director",
-    image: "/team/james.jpg",
   },
 ];
 

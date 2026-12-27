@@ -73,10 +73,10 @@ export const path = [
 
 export const faq = [
   { q: "What does KLVR do?", a: "KLVR is a creative and technology agency. We do branding, web design, content, marketing and software, and we create drone shows for events through our own brand, TYS.\n\nWhat ties it together is trust. AI has made it easy for every business to look good, so we help you show what's real about yours.", img: "/images/projects/lasemaroni.webp" },
-  { q: "What makes KLVR different from other agencies?", a: "We believe looking good doesn't prove anything anymore, and that people trust what feels real and human. So we start with your story, your people and your actual work.\n\nYou'll also deal with the people doing the work, including our founders, Saviour and James.", img: "/team/james.jpg" },
+  { q: "What makes KLVR different from other agencies?", a: "We believe looking good doesn't prove anything anymore, and that people trust what feels real and human. So we start with your story, your people and your actual work.\n\nYou'll also deal with the people doing the work, including our founders, Saviour and James.", img: "/images/projects/questify.webp" },
   { q: "Who does KLVR work with?", a: "We work with artists, photographers, designers, models, startups, Web3 teams and small businesses. Our work matters most when customers need to trust you before they pay.", img: "/images/projects/purifix-photography.webp" },
   { q: "How do I start a project with KLVR?", a: "Fill in the form on this page, call us or send an email to klvrcorp@gmail.com. Tell us what your business does and what you want more of.\n\nWe'll talk it through with you, agree on a goal, a plan and a price, and then begin.", img: "/images/projects/cece-the-designer.webp" },
-  { q: "Where is KLVR based?", a: "We work from Lagos, Nigeria and Oklahoma City in the United States, and we take on projects from anywhere in the world.", img: "/team/saviour.jpg" },
+  { q: "Where is KLVR based?", a: "KLVR is a creative agency based in Lagos, Nigeria. We also work from Oklahoma City in the United States, and we take on projects from anywhere in the world.", img: "/images/projects/blocly.webp" },
 ];
 
 export const interests = ["Branding", "Web Design", "Content", "Marketing", "Software", "Graphic Design", "Video Production", "Drone Shows", "Other"];

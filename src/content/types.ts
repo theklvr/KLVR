@@ -15,7 +15,7 @@ export interface TeamMember {
   _id: string;
   name: string;
   role: string;
-  image: string;
+  image?: string;
 }
 
 export interface BlogSection {

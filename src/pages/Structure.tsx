@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Navigate, useParams } from "react-router-dom";
 import { BigStrip, Cards, Clients, Faq, Hero, Intro, More, Numbers, Page, Picker, Process, ProjectForm, Quote, Recognition, Section, ServicesPicker, Showreel, Stats, Work, Zigzag } from "../components/blocks";
+import { Mark } from "../components/Mark";
 import { industries, industryPath, servicePath, services, type Entry } from "../content/catalog";
 import { CONTACT_EMAIL, intro, locations, PHONE, PHONE_HREF } from "../content/home";
 import { teamMembers } from "../lib/content";
@@ -72,7 +73,7 @@ export const AgencyPage = () => (
       <div className="founders">
         <p>KLVR was founded by Saviour and James. They still work on projects themselves, so you can always talk to them.</p>
         {teamMembers.map((m) => (
-          <figure key={m._id}><img src={m.image} alt={m.name} width="960" height="1280" loading="lazy" /><figcaption>{m.name}<br />{m.role}</figcaption></figure>
+          <figure key={m._id}>{m.image ? <img src={m.image} alt={m.name} width="960" height="1280" loading="lazy" /> : <div className="portrait"><Mark /><span>Photo coming soon</span></div>}<figcaption>{m.name}<br />{m.role}</figcaption></figure>
         ))}
       </div>
     </Section>

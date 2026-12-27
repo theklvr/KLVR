@@ -18,9 +18,9 @@ export interface RouteSeo {
 
 export const homeSeo: RouteSeo = {
   path: "/",
-  title: "KLVR | Creative Agency for Businesses People Can Trust",
+  title: "KLVR | Creative Agency in Lagos for Brands People Trust",
   description:
-    "AI has made it easy for every business to look good. KLVR is a creative agency that helps businesses build the kind of trust that's now hard to find.",
+    "KLVR is a creative agency in Lagos, Nigeria for branding, web design, content, marketing and software. We help businesses earn trust that's now hard to find.",
   canonical: `${SITE_URL}/`,
   image: DEFAULT_IMAGE,
   robots: "index, follow",
@@ -28,9 +28,10 @@ export const homeSeo: RouteSeo = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": ["Organization", "ProfessionalService"],
         "@id": `${SITE_URL}/#organization`,
         name: "KLVR",
+        alternateName: ["KLVR Agency", "KLVR Creative Agency", "theklvr"],
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/logo.svg`,
         image: DEFAULT_IMAGE,
@@ -63,6 +64,8 @@ export const homeSeo: RouteSeo = {
           { "@type": "Person", name: "James", jobTitle: "Co-founder & Creative Director" },
         ],
         knowsAbout: [
+          "Branding",
+          "Web design",
           "Building customer trust online",
           "Removing AI slop from business content",
           "Google Business Profile",
@@ -95,9 +98,9 @@ export const homeSeo: RouteSeo = {
         "@type": "WebPage",
         "@id": `${SITE_URL}/#webpage`,
         url: `${SITE_URL}/`,
-        name: "KLVR | Creative Agency for Businesses People Can Trust",
+        name: "KLVR | Creative Agency in Lagos for Brands People Trust",
         description:
-          "AI has made it easy for every business to look good. KLVR is a creative agency that helps businesses build the kind of trust that's now hard to find.",
+          "KLVR is a creative agency in Lagos, Nigeria for branding, web design, content, marketing and software. We help businesses earn trust that's now hard to find.",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": `${SITE_URL}/#organization` },
       },

@@ -1,6 +1,6 @@
 # KLVR
 
-> KLVR is a creative and technology agency started in 2020, working from Lagos, Nigeria and Oklahoma City, USA. It believes that AI has made it easy for every business to look good, so looking good doesn't prove anything anymore, and people trust what feels real and human. KLVR helps businesses avoid AI slop, reach people across the world and build the kind of trust that's now hard to find.
+> KLVR is a creative and technology agency in Lagos, Nigeria, started in 2020, working from Lagos and Oklahoma City, USA. It believes that AI has made it easy for every business to look good, so looking good doesn't prove anything anymore, and people trust what feels real and human. KLVR helps businesses avoid AI slop, reach people across the world and build the kind of trust that's now hard to find.
 
 ## What KLVR believes
 
@@ -34,6 +34,7 @@ AI has made it easy for every business to look good, so looking good doesn't pro
 - Work: https://www.theklvr.com/products
 - About the agency: https://www.theklvr.com/agency
 - Blog: https://www.theklvr.com/blog
+- How to choose a creative agency in Lagos: https://www.theklvr.com/blog/how-to-choose-a-creative-agency-in-lagos
 - What is AI slop, and how does it cost your business customers: https://www.theklvr.com/blog/what-is-ai-slop-and-how-it-costs-your-business
 
 ## Contact
