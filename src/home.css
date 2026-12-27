@@ -191,6 +191,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.055em; }
 .form form > button { grid-column: 1 / -1; justify-self: center; width: clamp(104px, 9.4vw, 180px); aspect-ratio: 1; border-radius: 50%; background: var(--accent); font-size: clamp(18px, 1.5vw, 28px); font-weight: 600; transition: background .2s, color .2s; }
 .form form > button:hover { background: #000; color: #fff; }
 .form [role="status"] { grid-column: 1 / -1; text-align: center; font-size: 17px; min-height: 1.4em; }
+.form__trap { position: absolute; left: -9999px; }
 .form [role="status"] a { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Other pages */

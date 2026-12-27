@@ -5,6 +5,7 @@ import { Footer } from "./Footer";
 import { Mark } from "./Mark";
 import { PageSeo } from "./PageSeo";
 import { projectPath, projects } from "../content/projects";
+import { sendContact } from "../lib/contact";
 import { awards, belief, beliefShort, clients, CONTACT_EMAIL, faq, interests, numbers, path as steps, process, stats, strip, tags, WHATSAPP, workOrder, workTitles } from "../content/home";
 import { servicePath, services, type Entry } from "../content/catalog";
 
@@ -319,22 +320,32 @@ export const Faq = () => (
   </Section>
 );
 
-/* Opens the visitor's own email app with everything filled in. */
+type Sending = "ready" | "sending" | "sent" | "failed";
+
 export function ProjectForm({ title = "Get in Touch with KLVR", as: Title = "h2" }: { title?: string; as?: "h1" | "h2" }) {
   const [picked, setPicked] = useState<string[]>([]);
-  const [opened, setOpened] = useState(false);
+  const [state, setState] = useState<Sending>("ready");
+  const [mail, setMail] = useState("");
+  const whatsapp = <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">send us a message on WhatsApp</a>;
   return (
     <section className="form wrap">
       <Title>{title}</Title>
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          const d = new FormData(e.currentTarget);
-          const lines = [String(d.get("message")), "", `Interested in: ${picked.join(", ") || "not chosen"}`, "", String(d.get("name")), String(d.get("email"))];
-          location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`New project from ${d.get("name")}`)}&body=${encodeURIComponent(lines.join("\n"))}`;
-          setOpened(true);
+          const form = e.currentTarget;
+          const d = new FormData(form);
+          const text = (k: string) => String(d.get(k) ?? "").trim();
+          if (state === "sending") return;
+          if (text("website")) return setState("sent"); // only a bot fills this box
+          setState("sending");
+          setMail(`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`New project from ${text("name")}`)}&body=${encodeURIComponent(text("message"))}`);
+          sendContact({ name: text("name"), email: text("email"), message: text("message"), interests: picked })
+            .then(() => { setState("sent"); form.reset(); setPicked([]); })
+            .catch(() => setState("failed"));
         }}
       >
+        <input name="website" className="form__trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
         <div>
           <input name="name" required autoComplete="name" placeholder="Your name*" aria-label="Your name" />
           <input name="email" type="email" required autoComplete="email" placeholder="Your email*" aria-label="Your email" />
@@ -349,8 +360,12 @@ export function ProjectForm({ title = "Get in Touch with KLVR", as: Title = "h2"
             </label>
           ))}
         </fieldset>
-        <button type="submit">Send</button>
-        <p role="status">{opened && <>Your email app should be open with your message. If it isn't, write to {CONTACT_EMAIL}. </>}You can also <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">send us a message on WhatsApp</a>.</p>
+        <button type="submit" disabled={state === "sending"}>{state === "sending" ? "Sending" : "Send"}</button>
+        <p role="status">
+          {state === "sent" && <>Thank you, we have your message and we'll reply by email. If it's urgent, you can {whatsapp}.</>}
+          {state === "failed" && <>Sorry, your message didn't go through. Please <a href={mail}>send it by email</a> or {whatsapp}.</>}
+          {(state === "ready" || state === "sending") && <>You can also {whatsapp}.</>}
+        </p>
       </form>
     </section>
   );
