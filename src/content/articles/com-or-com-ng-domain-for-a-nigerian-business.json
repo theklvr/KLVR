@@ -1,0 +1,57 @@
+{
+  "title": ".com or .com.ng: Which Domain Should a Nigerian Business Buy?",
+  "category": "Websites",
+  "description": "When a .com.ng is enough, when to pay more for a .com, what both cost to renew in Nigeria, and what to check before you buy either one.",
+  "date": "2026-12-28",
+  "intro": "If almost all your customers are in Nigeria and you're watching your budget, a .com.ng is a good choice and it's cheaper to renew. If you sell to people outside Nigeria, or you plan to, go for the .com. If your exact name is free on both and you can afford it, buy the two and let one of them send people to the other.",
+  "sections": [
+    {
+      "heading": "What the difference really is",
+      "paragraphs": [
+        "A .com doesn't belong to any country. A .com.ng is a Nigerian address, and it's managed by the Nigeria Internet Registration Association, which most people call NiRA. You don't have to be a registered company to buy one. NiRA's policy says .com.ng has been open to everybody since July 2008.",
+        "There's also the shorter .ng, like yourname.ng. It looks neat, but it usually costs about twice as much as a .com.ng, so think of it as something nice to have."
+      ]
+    },
+    {
+      "heading": "Does Google prefer one of them?",
+      "paragraphs": [
+        "Google says a country address like .ng is a strong sign that a website is meant for people in that country. That suits a bakery in Surulere that only delivers in Lagos. It's less helpful if you ship fabric to London and Houston, because you'd be telling Google that your website is for Nigeria.",
+        "A .com doesn't stop you from showing up in Nigeria. Google also looks at things like your address, your phone number, the currency on your site and your Business Profile. So don't throw away a .com you already have because somebody told you a .com.ng will put you on the first page."
+      ]
+    },
+    {
+      "heading": "What they cost, and the price people forget to check",
+      "paragraphs": [
+        "Hostnali, a company that sells domains, compared Nigerian prices in December 2026. On its list, Qservers charges ₦5,500 for the first year of a .com.ng and ₦7,000 to renew it. For a .com, the same company charges ₦14,000 at first and ₦20,000 to renew.",
+        "If you bought both at those prices, you'd pay ₦19,500 this year and ₦27,000 every year after that. VAT may be added, and prices change, so check again on the day you're buying.",
+        "Look at the renewal price before you look at the discount. On the same list, Hostinger sells a .com for ₦7,990 in the first year, and then it's ₦30,690 to renew. The renewal is what you'll be paying for as long as the business is open."
+      ]
+    },
+    {
+      "heading": "What if somebody already has the .com?",
+      "paragraphs": [
+        "Type it into your browser and see what comes up. If it's an unused page, or a business in another country that does something different, you can probably live with the .com.ng. You'll just have to say the full address clearly, because many people will type .com out of habit.",
+        "If it belongs to a business that sells what you sell, please think about another name. Imagine you sell wigs in Abuja and the .com belongs to a wig seller in Lagos. Some of the people who hear about you will end up on her website, and some of your emails may go to her too. It's much easier to change a name before you've printed the nylon bags."
+      ]
+    },
+    {
+      "heading": "Before you pay",
+      "paragraphs": [
+        "Say the name to a friend over the phone and ask them to type it. If they ask you how to spell it, or whether there's a hyphen, choose something simpler.",
+        "Then make sure the domain is registered with your own name and an email address you'll still be using in five years. If your web designer is buying it for you, send them this: \"Please register the domain in my name and with my email address, and send me the login when it's done. I'd also like to know the renewal price and the date it expires.\"",
+        "Put the renewal date in your phone calendar with a reminder a month before. If the domain expires, your website and any email address that uses it can stop working."
+      ]
+    },
+    {
+      "heading": "If you still can't decide",
+      "paragraphs": [
+        "Think about where the next hundred people who'll pay you are likely to live. If they're in Nigeria, buy the .com.ng today and get on with the business. You can add the .com later if it's still free, and send it to the same website. If a good number of them are abroad, pay the extra for the .com now."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "NiRA Domain Name Policy", "url": "https://nira.org.ng/pdf/NIRA-Domain-Names-Policy.pdf" },
+    { "title": "Google Search Central: Managing multi-regional and multilingual sites", "url": "https://developers.google.com/search/docs/advanced/crawling/managing-multi-regional-sites" },
+    { "title": "Hostnali: Domain registrars in Nigeria compared, December 2026", "url": "https://hostnali.ng/best-domain-registrar-in-nigeria/" }
+  ]
+}
