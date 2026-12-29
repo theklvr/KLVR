@@ -1,0 +1,59 @@
+{
+  "title": "How to Write the About Page of a Small Business",
+  "category": "Websites",
+  "description": "What to put on your About page so a stranger feels safe paying you, with a before and after example and five questions that help you write it.",
+  "date": "2026-12-29",
+  "intro": "Your About page should tell a stranger what you sell, who runs the business, where you work from and how they can check that you're real. Put those things first and keep your story short. Most people open that page because they're thinking of paying you and they want to feel safe about it.",
+  "sections": [
+    {
+      "heading": "Think about who is reading it",
+      "paragraphs": [
+        "Imagine a woman in Port Harcourt who has found a shop in Lagos that sells the exact school bags she wants. She likes the price. She has also heard enough stories about people who paid and never got their goods, so before she sends the money she taps About.",
+        "If all she finds is \"We are a customer-centric company committed to excellence\", she knows nothing new. She needs to know who will receive her money and what happens if the bag doesn't come. Write the page for her, and you'll find it easier to decide what to leave out."
+      ]
+    },
+    {
+      "heading": "Answer these five questions first",
+      "paragraphs": [
+        "Open the notes app on your phone and answer them the way you'd answer a customer who called you. What do you sell, and who usually buys it? Who runs the business? Where are you, and where do you deliver to? Why did you start? How can somebody reach a real person if there's a problem?",
+        "If you find it hard to type, record a voice note and write down what you said. People often explain their business very well when they're talking, then become stiff once they start writing. Keep the spoken version and only tidy the grammar."
+      ]
+    },
+    {
+      "heading": "A before and after you can compare",
+      "paragraphs": [
+        "Here's an example with a business we've made up. The first version says: \"Tolu's Kitchen is a leading food brand dedicated to providing top-notch culinary solutions to our esteemed clients across Nigeria.\"",
+        "The second version says: \"I'm Tolu, and I cook soups and stews in Yaba for people who get home too tired to cook. You order by Thursday evening, I cook on Friday, and a rider brings the bowls to you on Saturday morning, anywhere on the Mainland. I started by cooking for two friends at my old office. If your order comes late or something isn't right, call me on the number below and I'll pick up myself.\"",
+        "The second one is longer, but you now know who is cooking, how to order, where she delivers and who to call. None of it needed clever writing. She only had to say what she does each week."
+      ]
+    },
+    {
+      "heading": "Give people something they can check",
+      "paragraphs": [
+        "If you're registered with the Corporate Affairs Commission (CAC), put your registered name and number on the page. Anybody can look it up for free at search.cac.gov.ng, and it covers business names as well as companies. If your shop name is different from the registered one, say so in a sentence, so that nobody gets confused when a different name shows up on the bank transfer.",
+        "For a limited company, this may be more than good manners. The Companies and Allied Matters Act asks companies to show their registered name and number on official publications, and the law firm Templars says that applies to websites and social media pages too. Ask your lawyer or the CAC what your own business has to show.",
+        "A clear photo of you or your team helps as well, even if it was taken with a phone near a window. Please don't use a stock photo of people in an office you've never entered. Somebody may recognise it from another website, and then they'll wonder what else isn't true."
+      ]
+    },
+    {
+      "heading": "What you can leave out",
+      "paragraphs": [
+        "You don't need a mission, a vision and a list of core values unless they tell the customer something they can use. \"Integrity\" doesn't help anybody. \"If the size is wrong, we'll change it within seven days\" does, as long as you'll really do it.",
+        "Don't make the business look bigger than it is. If you work alone, write \"I\". Many people like buying from one person who answers the phone. And if you opened this year, say so. Leave out customer numbers and awards you can't prove, because one false claim can make a reader doubt the rest of the page.",
+        "Google's advice to website owners points the same way. It says trust matters most when it judges content, and it gives an About page as one example of where people can learn about whoever is behind a site."
+      ]
+    },
+    {
+      "heading": "End with one next step",
+      "paragraphs": [
+        "Once somebody has read about you, tell them what to do. It could be \"See this week's menu\" or \"Send me a message on WhatsApp\". One clear link is better than six.",
+        "Then send the page to a person who doesn't know your business well and ask them two questions: what do I sell, and would you pay me? If they hesitate on the second one, ask what's missing and add it. Look at the page again whenever you move, change your delivery days or bring in somebody new. The end of the year is a good time to do it, before January's customers start checking you out."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Google Search Central: Creating helpful, reliable, people-first content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
+    { "title": "Templars: CAC deadline on displaying company names and registration numbers", "url": "https://www.templars-law.com/app/uploads/2025/05/Regulatory-Update_CAC-Imposes-6-Six-Week-Deadline.pdf" },
+    { "title": "Legit.ng: How to verify a CAC certificate online", "url": "https://www.legit.ng/ask-legit/guides/1730212-how-verify-a-cac-certificate-online-minutes-office-visit-required/" }
+  ]
+}
