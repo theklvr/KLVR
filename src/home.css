@@ -314,3 +314,5 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.055em; }
   .first-visit .loader { display: none; }
   .hero h1, .strip ul, .bigstrip p, .mailstrip span, .float::before { animation: none; }
 }
+
+.news__grid > [hidden] { display: none; }

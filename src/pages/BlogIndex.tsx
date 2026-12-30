@@ -23,8 +23,9 @@ export default function BlogIndex() {
           <input type="search" placeholder="Search" aria-label="Search news" value={find} onChange={(e) => setFind(e.target.value)} />
         </div>
         <div className="news__grid">
-          {shown.slice(0, count).map((p, i) => (
-            <Link key={p.slug} to={`/blog/${p.slug}`}>
+          {/* Every article is in the page so search engines can find it. The older ones wait behind "show more". */}
+          {shown.map((p, i) => (
+            <Link key={p.slug} to={`/blog/${p.slug}`} hidden={i >= count}>
               <img src={p.slug.includes("tys") ? "/images/projects/tys.webp" : ["lasemaroni", "purifix-photography", "treasurense", "cece-the-designer", "questify", "blocly"].map((n) => `/images/projects/${n}.webp`)[i % 6]} alt="" loading="lazy" />
               <h2>{p.title}</h2>
               <span>{p.category.split(" / ").map(kind).join(" / ")}</span>

@@ -11,6 +11,7 @@ const seoModule = await import(
 
 const urls = seoModule.publicRoutes.map((route) => ({
   loc: route.path,
+  lastmod: route.jsonLd?.datePublished,
   changefreq: route.path === "/" ? "weekly" : "monthly",
   priority: route.path === "/" ? "1.0" : route.path === "/blog" ? "0.8" : "0.7",
 }));
@@ -20,7 +21,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
 ${urls
   .map(
     (u) => `  <url>
-    <loc>${SITE_URL}${u.loc === "/" ? "/" : u.loc}</loc>
+    <loc>${SITE_URL}${u.loc === "/" ? "/" : u.loc}</loc>${u.lastmod ? `\n    <lastmod>${u.lastmod}</lastmod>` : ""}
     <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`,

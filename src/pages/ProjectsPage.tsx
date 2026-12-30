@@ -9,7 +9,7 @@ export const ProjectsPage = () => (
     <section className="grid wrap">
       {findWork(workOrder).map((p, i) => (
         <Link key={p.id} to={projectPath(p)} className="job">
-          <span className="job__img"><img src={p.previewImage} alt="" width="1440" height="900" loading={i > 1 ? "lazy" : "eager"} /><em>View project <i>&rsaquo;</i></em></span>
+          <span className="job__img"><img src={p.previewImage} alt={`${workTitles[p.slug]}, by KLVR`} width="1440" height="900" loading={i > 1 ? "lazy" : "eager"} /><em>View project <i>&rsaquo;</i></em></span>
           <b>{String(i + 1).padStart(2, "0")}</b>
           <strong>{workTitles[p.slug]}</strong>
           <span>{tags[p.slug]}</span>

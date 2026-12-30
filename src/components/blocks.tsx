@@ -82,7 +82,7 @@ function Slides({ slugs }: { slugs: string[] }) {
       <div className="slides__strip"><Strip /></div>
       <Link to={projectPath(p)} className="slides__img" aria-label={workTitles[p.slug]}>
         {list.map((s, i) => (
-          <img key={s.id} src={s.previewImage} alt="" width="1440" height="900" className={i === on ? "on" : ""} loading={i ? "lazy" : "eager"} />
+          <img key={s.id} src={s.previewImage} alt={`${workTitles[s.slug]}, by KLVR`} width="1440" height="900" className={i === on ? "on" : ""} loading={i ? "lazy" : "eager"} />
         ))}
       </Link>
       <div className="slides__text">
@@ -202,7 +202,7 @@ export function Picker({ title, items, path }: { title: string; items: Entry[]; 
             <div key={item.slug} hidden={i !== on}>
               <ul className="chips">{item.chips.map((c) => <li key={c}><Link to={path(item)}>{c}</Link></li>)}</ul>
               <p>{item.summary}</p>
-              <More to={path(item)}>Learn more</More>
+              <More to={path(item)}>More about {item.name}</More>
             </div>
           ))}
         </div>
@@ -265,7 +265,7 @@ export const Work = ({ title = "KLVR Work", slugs = workOrder }: { title?: strin
     <div className="row" tabIndex={0} role="group" aria-label="Projects">
       {findWork(slugs).map((p, i) => (
         <Link key={p.id} to={projectPath(p)} className="job">
-          <span className="job__img"><img src={p.previewImage} alt="" width="1440" height="900" loading="lazy" /><em>View project <i>&rsaquo;</i></em></span>
+          <span className="job__img"><img src={p.previewImage} alt={`${workTitles[p.slug]}, by KLVR`} width="1440" height="900" loading="lazy" /><em>View project <i>&rsaquo;</i></em></span>
           <b>{two(i + 1)}</b>
           <strong>{workTitles[p.slug]}</strong>
           <span>{tags[p.slug]}</span>

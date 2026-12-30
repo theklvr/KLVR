@@ -337,7 +337,8 @@ export const projectDetailSeo: RouteSeo[] = projects.map((project) => {
 
 export const blogPostSeo: RouteSeo[] = articles.map((post) => ({
   path: `/blog/${post.slug}`,
-  title: `${post.title} | KLVR`,
+  /* Google cuts long titles, so the name only goes on when there is room for it. */
+  title: post.title.length > 58 ? post.title : `${post.title} | KLVR`,
   description: post.description,
   canonical: `${SITE_URL}/blog/${post.slug}`,
   image: DEFAULT_IMAGE,
