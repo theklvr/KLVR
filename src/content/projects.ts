@@ -59,7 +59,7 @@ export const projects: Project[] = [
     id: "project-birdie",
     slug: "birdie",
     name: "Birdie",
-    liveUrl: "https://getbirdie.vercel.app",
+    liveUrl: "https://birdie.theklvr.com",
     previewImage: "/images/projects/birdie.webp",
     category: "Study app",
     shortDescription:

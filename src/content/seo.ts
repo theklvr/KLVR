@@ -61,7 +61,7 @@ export const homeSeo: RouteSeo = {
         slogan: "People trust what feels real and human.",
         founder: [
           { "@type": "Person", name: "Saviour", jobTitle: "Co-founder & Technical Lead" },
-          { "@type": "Person", name: "James", jobTitle: "Co-founder & Creative Director" },
+          { "@type": "Person", "@id": "https://james.theklvr.com/#james", name: "James", alternateName: "Ibrahim Faith Temitope", jobTitle: "Co-founder & Creative Director", url: "https://james.theklvr.com/" },
         ],
         knowsAbout: [
           "Branding",

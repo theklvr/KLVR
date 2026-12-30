@@ -77,6 +77,7 @@ export const teamMembers: TeamMember[] = [
     _id: "team-james",
     name: "James",
     role: "Co-founder & Creative Director",
+    url: "https://james.theklvr.com",
   },
 ];
 
@@ -89,7 +90,7 @@ export const products = [
   },
   {
     name: "Birdie",
-    href: "https://getbirdie.vercel.app",
+    href: "https://birdie.theklvr.com",
     description:
       "Birdie is KLVR's study app. It teaches students from their own notes, slides and lecture recordings.",
   },

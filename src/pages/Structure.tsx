@@ -73,7 +73,7 @@ export const AgencyPage = () => (
       <div className="founders">
         <p>KLVR was founded by Saviour and James. They still work on projects themselves, so you can always talk to them.</p>
         {teamMembers.map((m) => (
-          <figure key={m._id}>{m.image ? <img src={m.image} alt={m.name} width="960" height="1280" loading="lazy" /> : <div className="portrait"><Mark /><span>Photo coming soon</span></div>}<figcaption>{m.name}<br />{m.role}</figcaption></figure>
+          <figure key={m._id}>{m.image ? <img src={m.image} alt={m.name} width="960" height="1280" loading="lazy" /> : <div className="portrait"><Mark /><span>Photo coming soon</span></div>}<figcaption>{m.url ? <a href={m.url}>{m.name}</a> : m.name}<br />{m.role}</figcaption></figure>
         ))}
       </div>
     </Section>

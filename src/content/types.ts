@@ -16,6 +16,7 @@ export interface TeamMember {
   name: string;
   role: string;
   image?: string;
+  url?: string;
 }
 
 export interface BlogSection {

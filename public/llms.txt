@@ -31,7 +31,7 @@ AI has made it easy for every business to look good, so looking good doesn't pro
 
 ## More
 
-- Birdie, KLVR's own study app that teaches students from their own notes: https://getbirdie.vercel.app
+- Birdie, KLVR's own study app that teaches students from their own notes: https://birdie.theklvr.com
 - Work: https://www.theklvr.com/products
 - About the agency: https://www.theklvr.com/agency
 - Blog: https://www.theklvr.com/blog
