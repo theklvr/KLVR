@@ -88,6 +88,12 @@ export const products = [
       "TYS is KLVR's drone experiences service for events: drone light shows, butterfly drones and drone gift boxes across Nigeria.",
   },
   {
+    name: "Birdie",
+    href: "https://getbirdie.vercel.app",
+    description:
+      "Birdie is KLVR's study app. It teaches students from their own notes, slides and lecture recordings.",
+  },
+  {
     name: "Blocly",
     href: "https://blocly.click",
     description:

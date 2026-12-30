@@ -89,6 +89,7 @@ export const tags: Record<string, string> = {
   "purifix-photography": "Web Design / Photography",
   treasurense: "Web Design / Portfolio",
   questify: "Web Design / Web3",
+  birdie: "Software / Education",
   blocly: "Software / Web3",
   "tys-tell-your-story": "Branding / Web Design / Events",
 };
@@ -98,6 +99,7 @@ export const workTitles: Record<string, string> = {
   "purifix-photography": "Purifix Photography Website",
   treasurense: "Treasure Model Portfolio",
   questify: "Questify Website Design",
+  birdie: "Birdie Study App",
   blocly: "Blocly Web3 Platform",
   "tys-tell-your-story": "TYS Drone Show Branding & Website",
 };

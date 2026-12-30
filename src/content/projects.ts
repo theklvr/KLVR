@@ -56,6 +56,29 @@ export const projects: Project[] = [
       "TYS is a KLVR service creating drone light shows, butterfly drones and drone gift boxes for events in Nigeria. See the brand, the website and the live site.",
   },
   {
+    id: "project-birdie",
+    slug: "birdie",
+    name: "Birdie",
+    liveUrl: "https://getbirdie.vercel.app",
+    previewImage: "/images/projects/birdie.webp",
+    category: "Study app",
+    shortDescription:
+      "Birdie is KLVR's own study app. Students add their notes, slides and lecture recordings, and Birdie teaches them from that material one goal at a time.",
+    fullDescription:
+      "Birdie is KLVR's own study app. Students add their notes, slides and lecture recordings, and Birdie teaches them from that material one goal at a time.",
+    overview: [
+      "Birdie started as a small app that James made to help his siblings study. Their friends began using it too, so we kept building it and it's now one of our own products.",
+      "It turns a course into a study path, asks questions as you go and only moves on when you've understood. It also solves problems step by step and keeps your course chats and timetable in one place.",
+    ],
+    services: ["Product strategy", "Interface design", "Web application development"],
+    technologies: ["Next.js", "Supabase", "Vercel"],
+    industry: "Education technology",
+    relationshipToKLVR: "owned-product",
+    seoTitle: "Birdie Study App | Projects & Work | KLVR",
+    seoDescription:
+      "Birdie is KLVR's own study app. Students add their notes, slides and lecture recordings, and Birdie teaches them from that material one goal at a time.",
+  },
+  {
     id: "project-blocly",
     slug: "blocly",
     name: "Blocly",
