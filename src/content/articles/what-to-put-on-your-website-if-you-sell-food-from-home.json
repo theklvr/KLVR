@@ -1,0 +1,66 @@
+{
+  "title": "What to Put on Your Website If You Sell Food From Home",
+  "category": "Websites",
+  "description": "What a home cook or baker in Nigeria should put on a simple website: the menu, delivery, order times, allergies and what NAFDAC says about packaged food.",
+  "date": "2026-12-31",
+  "intro": "Put your menu with sizes and prices, the areas you deliver to, how early people must order, how they pay, what's in the food, and your name and phone number. All of that can fit on one page. If you sell anything in a pack, a jar or a bottle, check NAFDAC's rules before you advertise it, because its guidelines say food products must be registered first.",
+  "sections": [
+    {
+      "heading": "Write the menu so nobody has to ask \"how many people will it feed?\"",
+      "paragraphs": [
+        "\"Jollof rice, big bowl\" means one thing to you and another thing to someone ordering for her husband's birthday. Give the size, how many people it feeds, what comes with it and the price. You could write it like this, with your own details:",
+        "\"Jollof rice, 5-litre bowl. Feeds about ten adults if there's another dish, or seven if it's the only food. Comes with fried plantain. Chicken is separate. ₦___. Medium pepper, and we can make it milder if you tell us when you order.\"",
+        "Start with the five or six things you cook best and can deliver without stress. And if prices change often because of the market, write the date you last updated them, so nobody argues with you over an old screenshot."
+      ]
+    },
+    {
+      "heading": "Say when you need the order and where you deliver",
+      "paragraphs": [
+        "Suppose Kemi bakes in Ogba and someone in Ajah messages her at 9pm for a cake the next morning. If her page says \"Cakes need three days' notice, and we deliver to Ikeja, Ogba, Agege and Magodo\", that conversation is short and nobody is upset.",
+        "List the areas by name and put the delivery price beside each one, or say that the customer pays the rider directly. Add the days you don't cook. If people can pick up, give the nearest bus stop or landmark and send the full address after they've paid."
+      ]
+    },
+    {
+      "heading": "Tell people what's in the food",
+      "paragraphs": [
+        "Someone with a groundnut allergy can't guess that you fry in groundnut oil. Under each item, mention the foods that often cause allergies. NAFDAC's labelling guidelines for packaged food ask for these to be declared, and they're a good list for a menu too: wheat and other cereals with gluten, eggs, milk, fish, crayfish and other shellfish, peanuts (groundnuts), soybeans and nuts.",
+        "Be honest about your kitchen as well. If you fry chin chin and roast groundnuts in the same place, write, \"We use groundnuts, eggs, milk and wheat in our kitchen, so we can't promise that any item is completely free of them.\" It's better to lose that order than to make someone sick."
+      ]
+    },
+    {
+      "heading": "Check NAFDAC before you advertise packaged food",
+      "paragraphs": [
+        "NAFDAC's guidelines for very small food producers say that no food product should be made, advertised or sold in Nigeria unless it has been registered. Its advertising guidelines say you also need approval for the advert itself. So if you sell bottled zobo, jars of pepper sauce or sealed packs of chin chin, find out where you stand before you put them on a website.",
+        "There is a route for micro businesses, but it doesn't cover everything. The guidelines leave out drinks, packaged cooked rice and beans, milk products, and meat and fish that aren't dried, because the risk is higher. That doesn't mean you can sell those without registering, so ask what applies to you.",
+        "The guidelines we read don't clearly say what applies to a meal that's cooked to order and eaten the same day. Please don't assume a home kitchen is exempt. You can call NAFDAC on 0700 1 623322, and ask your state or local government health office if you need a food handler's test too. When you have a registration number, show it beside the product it belongs to."
+      ]
+    },
+    {
+      "heading": "Use photos of the food you delivered",
+      "paragraphs": [
+        "A picture from Google may look better than yours, but the customer will compare it with what arrives. Take a photo of the bowl as it leaves your house, in daylight, with the lid open. Then take one with a hand or a spoon in it, so people can see how big it is."
+      ]
+    },
+    {
+      "heading": "Explain payment and what happens if something goes wrong",
+      "paragraphs": [
+        "Say how much you need before you start cooking, and make sure the account name matches the business name or is explained. A line like \"The account is in my name, Kemi Adebayo, because I run the business myself\" can stop a new customer from worrying.",
+        "Then write down your rule for cancellations and spoiled orders while nobody is angry. For example: \"If you cancel two days before, we'll refund you in full. After that we've already bought the ingredients, so we'll keep half. If your food arrives spilled or wrong, send a photo within an hour and we'll replace it or refund you.\" Choose a rule you can really keep."
+      ]
+    },
+    {
+      "heading": "Make ordering one step",
+      "paragraphs": [
+        "You don't need a shopping cart when you're starting. A WhatsApp button that opens with a message already typed will do most of the work:",
+        "\"Hello, I'd like to order ___ for ___ people. I need it on ___ at ___. Please deliver to ___. Allergies: ___.\"",
+        "Before you share the link, send it to a friend who has never bought from you and ask her to place an order without calling you. Every question she sends you is something that's still missing from the page."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "NAFDAC: Guidelines for inspection of micro scale enterprises in Nigeria", "url": "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/FSAN/2025-2030/Guidelines-for-Inspection-of-Micro-Scale-Enterprises-in-Nigeria.pdf" },
+    { "title": "NAFDAC: Guidelines for advertisement control of food products in Nigeria", "url": "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/FR_and_R/Guidelines-for-Advertisement-Control-of-Food-Products-in-Nigeria-Revised.pdf" },
+    { "title": "NAFDAC: Guidelines for food labelling", "url": "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/FOOD/Guidelines-For-Food-Labelling_Labelling.pdf" },
+    { "title": "NAFDAC: Micro, small and medium enterprises, with contact numbers", "url": "https://nafdac.gov.ng/our-services/micro-small-medium-enterprises-msme1/" }
+  ]
+}
