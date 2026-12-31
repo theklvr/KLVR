@@ -69,6 +69,7 @@ export const projects: Project[] = [
     overview: [
       "Birdie started as a small app that James made to help his siblings study. Their friends began using it too, so we kept building it and it's now one of our own products.",
       "It turns a course into a study path, asks questions as you go and only moves on when you've understood. It also solves problems step by step and keeps your course chats and timetable in one place.",
+      "We gave it a new look at the end of 2026. Every course is now an object you can recognise, like a pile of books or a pair of dice, and there are very few words on each screen. A weaver bird sits in the middle, and you tap it whenever you need help.",
     ],
     services: ["Product strategy", "Interface design", "Web application development"],
     technologies: ["Next.js", "Supabase", "Vercel"],

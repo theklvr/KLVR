@@ -18,6 +18,17 @@ const MOVED: [string, string][] = [
   ["/partnerships", "/agency"],
 ];
 
+/** Counts visits for the admin page, with no cookies and nothing that says who the person is. */
+function VisitCount() {
+  const { pathname: path } = useLocation();
+  useEffect(() => {
+    if (!path || !/(^|\.)theklvr\.com$/.test(location.hostname)) return;
+    // This key is meant to be public. Here it can only add one to a counter.
+    void fetch("https://hnnruyllrarhouxborty.supabase.co/rest/v1/rpc/site_hit", { method: "POST", keepalive: true, headers: { apikey: "sb_publishable_7C1kWy3NxQs4oJbEQ6FARw_gZaSmQb8", "Content-Type": "application/json" }, body: JSON.stringify({ p_site: "klvr", p_path: path, p_from: document.referrer || null }) }).catch(() => {});
+  }, [path]);
+  return null;
+}
+
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -30,6 +41,7 @@ export function AppRoutes() {
   return (
     <>
       <ScrollToTop />
+      <VisitCount />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/services" element={<ServicesPage />} />

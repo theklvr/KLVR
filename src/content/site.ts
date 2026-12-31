@@ -92,7 +92,7 @@ export const products = [
     name: "Birdie",
     href: "https://birdie.theklvr.com",
     description:
-      "Birdie is KLVR's study app. It teaches students from their own notes, slides and lecture recordings.",
+      "Birdie is KLVR's study app. It teaches students from their own notes, slides and lecture recordings, and it keeps their class chats and timetable in the same place.",
   },
   {
     name: "Blocly",
