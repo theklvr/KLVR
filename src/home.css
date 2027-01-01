@@ -83,6 +83,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.055em; }
 .more:hover { text-decoration: underline; text-underline-offset: 5px; }
 .intro { padding: clamp(80px, 11vw, 210px) var(--pad) clamp(80px, 11vw, 210px) 27.7%; font-size: clamp(21px, 1.95vw, 38px); line-height: 1.23; }
 .intro p { max-width: 21em; }
+.intro .more { margin-right: 1.3em; }
 .intro .logo { display: block; margin-top: 1em; }
 .numbers, .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 8%; padding: 0 var(--in) clamp(90px, 9.5vw, 180px); }
 .numbers strong, .stats strong { display: block; font-size: clamp(66px, 7.4vw, 142px); font-weight: 600; letter-spacing: -.065em; line-height: 1; }

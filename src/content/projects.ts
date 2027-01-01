@@ -8,6 +8,7 @@ export type Project = {
   slug: string;
   name: string;
   liveUrl: string;
+  appUrl?: string;
   previewImage: string;
   category: string;
   shortDescription: string;
@@ -60,6 +61,7 @@ export const projects: Project[] = [
     slug: "birdie",
     name: "Birdie",
     liveUrl: "https://birdie.theklvr.com",
+    appUrl: "https://birdie.theklvr.com/downloads/birdie.apk",
     previewImage: "/images/projects/birdie.webp",
     category: "Study app",
     shortDescription:
