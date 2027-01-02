@@ -1,0 +1,66 @@
+{
+  "title": "How to Take Good Product Photos With Your Phone",
+  "category": "Marketing",
+  "description": "How to take clear product photos with a phone, a window and a bedsheet, which six pictures to take of each item, and how to send them without losing quality.",
+  "date": "2027-01-02",
+  "intro": "Put the product near a window in the daytime, switch off the bulb in the room, and stand it on something plain. Clean your camera lens, tap the product on your screen so it's sharp, and move closer instead of zooming in. Then take the same six pictures of everything you sell, so a customer can see the size, the back and the small details without sending you a message to ask.",
+  "sections": [
+    {
+      "heading": "Find your light before anything else",
+      "paragraphs": [
+        "Good light helps more than a newer phone. Look for a window or an open doorway that's bright but doesn't have the sun shining straight through it. If the sun is coming in, hang a thin white curtain or come back an hour later. Strong afternoon sun makes hard shadows, and it can make a cream bag look white.",
+        "Turn off the yellow bulb as well. When daylight and a bulb mix, one side of the product can look blue while the other looks orange, and that's hard to fix afterwards.",
+        "Put the product beside the window so the light comes from one side. If the other side is too dark, stand a white cardboard sheet or a piece of styrofoam there, just outside the picture. It'll throw some of the light back."
+      ]
+    },
+    {
+      "heading": "Use a plain background you can use again",
+      "paragraphs": [
+        "A white or cream bedsheet works if you iron it. So does a big sheet of cardboard paper from a stationery shop. Tape the top to the wall and let it curve down onto the table, so there's no line behind the product.",
+        "Keep the same background for everything. When somebody opens your page and sees twenty bags on the same cream sheet, it feels like a shop. With twenty different bedrooms behind them, it's harder to tell that the bags all come from you."
+      ]
+    },
+    {
+      "heading": "Set up the phone",
+      "paragraphs": [
+        "Wipe the lens with a soft, clean cloth. Your phone has been in your pocket and your hand all day, and a greasy lens makes everything look foggy.",
+        "Tap the product on the screen so the camera focuses on it. On an iPhone, you can hold your finger there until you see AE/AF Lock, which keeps the focus and brightness the same for the next picture. You can also drag the small sun icon up or down to change the brightness. On a Google Pixel, tap the product and then tap the lock. Other Android phones have something similar, but it may be in a different place.",
+        "Don't pinch the screen to zoom. Walk closer, and if the picture goes blurry, step back a little and crop it later. Rest the phone on a stack of books if your hands shake, and use the timer."
+      ]
+    },
+    {
+      "heading": "The six pictures to take of every product",
+      "paragraphs": [
+        "Imagine you sell ankara handbags in Yaba. For each bag, start with the whole front, with a little space around it. Then take the back, because people wonder about it. The third is the inside with the zip open. The fourth is a close picture of the stitching or the handle.",
+        "The fifth shows the size. Put the bag on somebody's shoulder, or place a phone or a bottle of water beside it. \"12 inches\" is hard to imagine, but everybody knows how big a bottle of water is.",
+        "The last one is for honesty. If the pattern falls differently on each bag, photograph two of them together and say so. If there's a small mark on the one you're selling at a discount, show it. It's much easier than having that conversation after delivery."
+      ]
+    },
+    {
+      "heading": "Check the colour while the product is in front of you",
+      "paragraphs": [
+        "Hold the phone beside the real item near the window. Does the wine colour look red on your screen? Reduce the brightness, take it again and compare. It takes a minute, and it saves you from a customer who says \"this isn't what I ordered\" and is right.",
+        "When you edit, stay with brightness, cropping and straightening. Leave the filters alone, because they change the colour people are paying for. If the bag comes in four colours, take a picture of each one instead of writing \"other colours available.\""
+      ]
+    },
+    {
+      "heading": "Keep one clean copy",
+      "paragraphs": [
+        "You may want your price and phone number on the picture for WhatsApp Status, and that's fine. Just save a copy with nothing written on it first. If you ever list your products on Google through Merchant Center, it doesn't accept prices, watermarks or added logos on the product picture. It also says pictures must be at least 500 by 500 pixels for all products from 31 January 2027, and it recommends 1500 by 1500 or more.",
+        "Be careful how you send photos to your designer or web developer too. WhatsApp makes ordinary photos smaller. Send them as a document instead, by tapping the attachment button, choosing Document and picking the photo, or put them in a shared Google Drive folder."
+      ]
+    },
+    {
+      "heading": "Try it with your best seller today",
+      "paragraphs": [
+        "You don't have to photograph the whole shop this weekend. Choose the item people ask about most, take the six pictures, and put them up in place of the old ones. Then watch your messages for a week. If people stop asking \"how big is it?\" and start asking \"can you deliver to Surulere?\", you'll know the pictures are answering them, and you can do the next five products the same way."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Apple: Use iPhone camera tools to set up your shot", "url": "https://support.apple.com/guide/iphone/iph3dc593597/ios" },
+    { "title": "Google: Pixel Camera Help", "url": "https://support.google.com/pixelcamera/answer/14106982" },
+    { "title": "Google Merchant Center Help: Image link", "url": "https://support.google.com/merchants/answer/6324350?hl=en" },
+    { "title": "gHacks: How to send photos as a document on WhatsApp", "url": "https://www.ghacks.net/how-to-send-pictures-on-whatsapp-in-high-quality/" }
+  ]
+}
